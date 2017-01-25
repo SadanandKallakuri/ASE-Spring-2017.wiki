@@ -21,7 +21,17 @@ Accordingly, five classes have been identified and named as User, Account, Indiv
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab1-Class%20Diagram%20For%20A%20Chat%20Application/Documentation/Iteration%202%20Issues.png" width="650"/>. <br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab1-Class%20Diagram%20For%20A%20Chat%20Application/Documentation/Iteration%203.png" width="650"/>. <br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab1-Class%20Diagram%20For%20A%20Chat%20Application/Documentation/Iteration%203%20Issues.png" width="650"/>. <br><br>
-<b>3.Create a GitHub account, create a repository in remote GitHub and clone it to local repository.
+<b>3.Create a GitHub account, create a repository in remote GitHub and clone it to local repository.</b><br><br>
+* A new repository ASE-Spring-2017 has been created in remote GitHub and has been cloned to local machine.<br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab1-Class%20Diagram%20For%20A%20Chat%20Application/Documentation/Clone.png" width="650"/>. <br><br>
+* A new file named Lab-1 Class diagram has been created in this repository.
+* Source and documentation folders have been added to this file.
+* Lab Assignment-1 documentation has been added to the documentation folder created above.<br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab1-Class%20Diagram%20For%20A%20Chat%20Application/Documentation/Changes%20in%20Local.png" width="650"/>. <br><br>
+* All the above changes made in the local machine have been synced to the remote GitHub.<br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab1-Class%20Diagram%20For%20A%20Chat%20Application/Documentation/Sync.png" width="650"/>. <br><br>
+
+
 
 
 
