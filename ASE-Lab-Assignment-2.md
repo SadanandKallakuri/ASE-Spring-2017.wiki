@@ -33,6 +33,16 @@ Home: Home page should use external web service to mark Start and End Points usi
 * Once the user logs in to the application, he is redirected to the home page, where he can enter the source and destination of his choice to get the route between them along with the weather at both ends.<br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Map.png"  height 600 /><br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Weather.png"  height 600 /><br><br>
+* Autocomplete feature has been incorporated at both the source and destination fields.<br>
+<https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Autocomplete1.png"  height 600 /><br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Autocomplete2.png"  height 600 /><br><br>
+* The user can obtain the route by entering locations of his choice as shown below.<br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Directions1.png"  height 600 /><br><br>
+* When the user hits on the get weather button, he can fetch the weather information at the locations which he selected on the map.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Temperature.png"  height 600 /><br><br>
+* Finally the code quality is checked in JSLint.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/JSlint.png"  height 600 /><br><br>
+
 
 
 
