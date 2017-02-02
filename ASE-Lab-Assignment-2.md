@@ -34,7 +34,7 @@ Home: Home page should use external web service to mark Start and End Points usi
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Map.png"  height 600 /><br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Weather.png"  height 600 /><br><br>
 * Autocomplete feature has been incorporated at both the source and destination fields.<br>
-<https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Autocomplete1.png"  height 600 /><br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Autocomplete1.png"  height 600 /><br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Autocomplete2.png"  height 600 /><br><br>
 * The user can obtain the route by entering locations of his choice as shown below.<br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%202-Web%20Application/Documentation/Directions1.png"  height 600 /><br><br>
