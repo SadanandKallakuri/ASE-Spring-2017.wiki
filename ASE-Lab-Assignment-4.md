@@ -1,4 +1,4 @@
-# Lab Assignment 3
+#<p align="center"><b>Lab Assignment 3</b></p>
 
 <i> Name : Sadanand Kallakuri<br>
     Class id : 37<br></i>
