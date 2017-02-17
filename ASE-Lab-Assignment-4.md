@@ -1,4 +1,3 @@
-<BODY>
 <h1 align="center"><b>Lab Assignment 4</b></h1>
 
 <i> Name : Sadanand Kallakuri<br>
@@ -66,9 +65,6 @@ Clarifai is a self-service API that allows developers to make audio and video fi
 Lab tutorial 4.<br>
 https://www.clarifai.com/<br>
 https://www.youtube.com/watch?v=NT1qxmqH1eM<br>
-
-</BODY>
-
 
 
 
