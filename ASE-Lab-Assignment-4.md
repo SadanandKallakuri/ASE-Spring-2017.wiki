@@ -51,8 +51,8 @@ Clarifai is a self-service API that allows developers to make audio and video fi
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Select%20pic.png" height="500" width="280" /></div><br><br>
 * Once the image is uploaded all the information is extracted and displayed in the form of a list.<br><br>
-<h3><img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Panda%201.png" alt="Android" height=500px hspace="60"/>
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Panda%202.png" alt="Android" height=500px hspace="30"  /></h3>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Panda%201.png" alt="Android" height=500px hspace="60"/>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Panda%202.png" alt="Android" height=500px hspace="30"  />
 * When we upload image of pandas, information related to it such as mammal, nature , wildlife and endangered are displayed along with their respective index.<br><br>
 * The results for some other random images are shown below.<br><br>
 <h3><img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Rocket%201.png" alt="Android" height="500" hspace="60"/>
