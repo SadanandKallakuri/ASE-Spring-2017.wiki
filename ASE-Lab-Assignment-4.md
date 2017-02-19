@@ -56,9 +56,9 @@ Clarifai is a self-service API that allows developers to make audio and video fi
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Panda%202.png" alt="Android" height=500px hspace="30"  />
 * When we upload image of pandas, information related to it such as mammal, nature , wildlife and endangered are displayed along with their respective index.<br><br>
 * The results for some other random images are shown below.<br><br>
-<h3><img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Rocket%201.png" alt="Android" height="500" hspace="60"/>
+<h3><img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Rocket%201.png" alt="Android" height="500" >
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Rocket%202.png" alt="Android" height="500" hspace="30"/><br>
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Gandhi.png" alt="Android" height="500" hspace="60"/>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Gandhi.png" alt="Android" height="500" />
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Math.png" alt="Android" height="500" hspace="30" /></h3>
 * I have used the SQLite database for storing the details of the users, so that only registered users can use the app. A sample code snippet is shown below.<br><br> 
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/SQLite.png" height="600"/><br><br>
