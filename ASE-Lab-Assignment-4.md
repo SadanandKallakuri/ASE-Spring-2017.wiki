@@ -46,7 +46,7 @@ Clarifai is a self-service API that allows developers to make audio and video fi
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Login%20entry.png"  height="500" width="280" /></div><br><br>
 * On successful login, we are redirected to the home page of our application.<br><br>
-<h2><b><u>Image Recognition:</u></b><br>
+<h2><b><u>Image Recognition:</u></b><br><br>
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Upload1.png"  height="500" width="280" /></div><br><br>
 * In this screen, the user can upload a image of his choice by clicking the button on the bottom-right corner.<br><br>
@@ -64,13 +64,13 @@ Clarifai is a self-service API that allows developers to make audio and video fi
 Similarly the recognization is done for Gandhi and for a mathematical picture.<br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Gandhi.png" alt="Android" height="500" />
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Math.png" alt="Android" height="500" hspace="30" /></h3><br><br>
-<b><u> SQL Lite Database:</u></b><br>
+<h2><b><u> SQL Lite Database:</u></b><br>
 SQLite  is a relational database management system contained in a C programming library. In contrast to many other database management systems, SQLite is not a client–server database engine. Rather, it is embedded into the end program.
 SQLite is ACID-compliant and implements most of the SQL standard, using a dynamically and weakly typed SQL syntax that does not guarantee the domain integrity.
 SQLite is a popular choice as embedded database software for local/client storage in application software such as web browsers. It is arguably the most widely deployed database engine, as it is used today by several widespread browsers, operating systems, and embedded systems (such as mobile phones), among others. SQLite has bindings to many programming languages.<br>
 * I have used the SQLite database for storing the details of the users, so that only registered users can use the app. A sample code snippet is shown below.<br><br> 
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/SQLite.png" height="600"/><br><br>
-<b><u> References:</u></b><br>
+<h2><b><u> References:</u></b><br>
 Lab tutorial 4.<br>
 https://www.clarifai.com/<br>
 https://www.youtube.com/watch?v=NT1qxmqH1eM<br>
