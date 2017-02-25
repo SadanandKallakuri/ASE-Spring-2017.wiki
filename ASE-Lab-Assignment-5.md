@@ -17,6 +17,8 @@ In this page, there are fields for storing the user details. Also, the user can 
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%205-Android%20App%20Image%20and%20Map/Documentation/Photo%20options.jpeg" height="500" width="280" /></div><br><br>
 If the user selects **Take Photo** then he can capture image using Camera as show below and the same will be stored in Local Storage also.<br><br>
+<b>Code:</b><br>
+
                     Intent intent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);<br><br>
 
 <div align="center">
@@ -25,6 +27,8 @@ Once, the image is captured it will be displayed on the signup page. Here,the us
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%205-Android%20App%20Image%20and%20Map/Documentation/Signup%20Camera1.jpeg" height="500" width="280" /></div><br><br>
 If the **Choose from Library** is opted then the image can be selected from Gallery as shown below.<br><br>
+<b>Code:</b><br>
+
                     Intent intent = new Intent(
                             Intent.ACTION_PICK,
                             android.provider.MediaStore.Images.Media.EXTERNAL_CONTENT_URI);<br><br>
@@ -34,7 +38,7 @@ If the **Choose from Library** is opted then the image can be selected from Gall
 Once, the image is selected it will be displayed on the signup page. Here,the user can enter his details as shown below.<br><br>
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%205-Android%20App%20Image%20and%20Map/Documentation/Signup%20Gallery.jpeg" height="500" width="280" /></div><br><br>
-After, adding the photo, inserting the user details and the address field been auto populated with current location, the user can hit on the <b>SIGN UP<b> button. Then the user will be redirected to Home page that contain Google Map with Marker at the Address selected in Signup page. Also at the marker the image that is selected during registration will be displayed as shown below. Location Manager is used to display the selected address on Google Maps based on Latitude and Longitude of the Address.<br><br>
+After, adding the photo, inserting the user details and the address field been auto populated with current location, the user can hit on the <b>SIGN UP</b> button. Then the user will be redirected to Home page that contain Google Map with Marker at the Address selected in Signup page. Also at the marker the image that is selected during registration will be displayed as shown below. Location Manager is used to display the selected address on Google Maps based on Latitude and Longitude of the Address.<br><br>
 
 <b>Code for Auto-Filling Address</b><br>
 
