@@ -22,8 +22,8 @@ Here, we extend the GvrActivity, GvrActivity is the starting point for coding an
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%206-Google%20Cardboard%20and%20Smart%20Watch/documentation/5.png" alt="Android" height=300px width=450px hspace="30"  /></div><br><br>
 <b>Screenshots of game when player successfully finds the treasure.</b><br><br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%206-Google%20Cardboard%20and%20Smart%20Watch/documentation/3.png" alt="Android" height=300px width=400px >
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%206-Google%20Cardboard%20and%20Smart%20Watch/documentation/6.png" alt="Android" height=300px width=400px hspace="10"  /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%206-Google%20Cardboard%20and%20Smart%20Watch/documentation/3.png" alt="Android" height=300px width=350px >
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%206-Google%20Cardboard%20and%20Smart%20Watch/documentation/6.png" alt="Android" height=300px width=350px hspace="10"  /></div><br><br>
 As shown in the screenshots, when the treasure is successfully found, its color changes to yellow.<br><br>
 <b>2) Create an innovative application and deploy it on smart watch emulator.</b><br><br>
 ### <b>Smart Watch:</b><br><br>
