@@ -30,30 +30,30 @@ Below images show the landing and login pages of the application, where the user
 **Web View:**
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/LandingWeb.JPG" height=500px ><br><br>
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/LoginWeb.JPG" height=500px  /><br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/LoginWeb.JPG" height=500px  /><br><br></div>
 **Android View:**
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/LandingAndroid.JPG" alt="Android" height=500px >
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/LoginAndroid.JPG" alt="Android" height=500px hspace="30"  /><br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/LoginAndroid.JPG" alt="Android" height=500px hspace="30"  /></div><br><br>
 In the sidebar menu, options such as login, change password and profile picture along with other settings are provided for the user.<br><br>
 **Web View:**
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/SidebarLandWeb.JPG" height=500px ><br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/SidebarLandWeb.JPG" height=500px ><br><br></div>
 
 **Android View:**
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/SidebarLandAndroid.JPG" alt="Android" height=500px >
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/SidebarLandAndroid.JPG" alt="Android" height=500px ></div>
 
  
 New users can register from home page or login page using the **(New Users Register Here)** button. The user has to give his name, username, password along with the email id for successful user creation.<br><br>
 **Web View:**
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Panda%201.png" alt="Android" height=500px >
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Panda%202.png" alt="Android" height=500px hspace="30"  /><br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/RegisterWeb.JPG" height=500px ></div><br><br>
+
 **Android View:**
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Panda%201.png" alt="Android" height=500px >
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Panda%202.png" alt="Android" height=500px hspace="30"  /><br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/RegisterAndroidJPG.JPG"  height=500px ></div>
+
 
 
 
