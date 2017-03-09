@@ -72,7 +72,7 @@ Below images show another working example of the app.<br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/TexasMapsAndroid.JPG"  height=500px ></div><br><br>
 The below are few test cases that are executed on the application using Karma.<br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/TestCases.jpg" "alt="Android"><br><br>
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/karma." "alt="Android">
+<i="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/karma.jpg" "alt="Android">
 <h3><b><u>References</u></b></h3>
 ASE Tutorial-5
 
