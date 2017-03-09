@@ -47,13 +47,32 @@ New users can register from home page or login page using the **(New Users Regis
 <b>Web View:</b><br><br>
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/RegisterWeb.JPG" height=500px ></div><br><br>
-
 <b>Android View:</b><br><br>
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/RegisterAndroidJPG.JPG"  height=500px ></div><br><br>
 Once the user successfully logs in, he is redirected to the home page, where user enters a city name and markers will be displayed on the map corresponding to the cinema's location.<br><br>
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/MapsKansasWeb.JPG" height=500px ></div><br><br>
+When the users clicks on the marker, that cinema's name, address along with temperature and weather conditions are displayed as shown below.<br><br>
+<b>Web View:</b><br><br>
+<div align="center">
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/KansasAddWeb2.JPG" height=500px ></div><br><br>
+<b>Android View:</b><br><br>
+<div align="center">
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/KansasAddAndroid3.JPG"  height=500px ></div><br><br>
+Autocomplete feature has also been incorporated into the application.<br><br> 
+<div align="center">
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/AutocompleteWeb.JPG" height=500px ></div><br><br>
+Below images show another working example of the app.<br><br>
+<b>Web View:</b><br><br>
+<div align="center">
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/TexasMapsWeb.JPG" height=500px ></div><br><br>
+<b>Android View:</b><br><br>
+<div align="center">
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/TexasMapsAndroid.JPG"  height=500px ></div><br><br>
+
+
+
 
 
 
