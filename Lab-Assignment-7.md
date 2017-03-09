@@ -49,7 +49,7 @@ New users can register from home page or login page using the **(New Users Regis
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/RegisterWeb.JPG" height=500px ></div><br><br>
 <b>Android View:</b><br><br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/RegisterAndroidJPG.JPG"  height=500px ></div><br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/registerAndroid.JPG"  height=500px ></div><br><br>
 Once the user successfully logs in, he is redirected to the home page, where user enters a city name and markers will be displayed on the map corresponding to the cinema's location.<br><br>
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/MapsKansasWeb.JPG" height=500px ></div><br><br>
@@ -70,6 +70,17 @@ Below images show another working example of the app.<br><br>
 <b>Android View:</b><br><br>
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/TexasMapsAndroid.JPG"  height=500px ></div><br><br>
+The below are few test cases that are executed on the application using Karma.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/TestCases.jpg" "alt="Android"><br><br>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/karma.JPG" "alt="Android">
+<h3><b><u>References</u></b></h3>
+ASE Tutorial-5
+
+<a href="http://stackoverflow.com">http://stackoverflow.com</a> 
+
+<a href="http://www.tutorialspoint.com/ionic/">http://www.tutorialspoint.com/ionic/</a>
+
+<a href="http://ionicframework.com/">http://ionicframework.com/</a>
 
 
 
