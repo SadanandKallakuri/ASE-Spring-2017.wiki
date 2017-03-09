@@ -25,7 +25,7 @@ These are the wireframes for the landing page, login page and register page used
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/WireframeLanding.png" alt="Android" height=500px >
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/WireframeLogin.png" alt="Android" height=500px hspace="30"  /><br><br>
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/WireframeLanding.png" height=500px /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/WireframeRegister.png" height=500px /></div><br><br>
 Below images show the landing and login pages of the application, where the user has the options to either login into the application or to register. Once the user clicks on Login button he will be redirected to Login page, where user has to enter email id or password for successful login. Both web and android views are shown below.<br><br>
 <b>Web View:</b><br><br>
 <div align="center">
@@ -43,8 +43,6 @@ In the sidebar menu, options such as login, change password and profile picture 
 <b>Android View:</b><br><br>
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/SidebarLandAndroid.JPG" alt="Android" height=500px ></div><br><br>
-
- 
 New users can register from home page or login page using the **(New Users Register Here)** button. The user has to give his name, username, password along with the email id for successful user creation.<br><br>
 <b>Web View:</b><br><br>
 <div align="center">
@@ -52,7 +50,15 @@ New users can register from home page or login page using the **(New Users Regis
 
 <b>Android View:</b><br><br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/RegisterAndroidJPG.JPG"  height=500px ></div>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/RegisterAndroidJPG.JPG"  height=500px ></div><br><br>
+Once the user successfully logs in, he is redirected to the home page, where user enters a city name and markers will be displayed on the map corresponding to the cinema's location.<br><br>
+<div align="center">
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/MapsKansasWeb.JPG" height=500px ></div><br><br>
+
+
+
+
+
 
 
 
