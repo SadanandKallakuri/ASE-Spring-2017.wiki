@@ -4,7 +4,7 @@
     Class id : 37<br></i>
 <hr><br>
 
-##<b><u> Objective:</u></b><br>
+## <b><u> Objective:</u></b><br>
 The main aim of this tutorial is to develop a mashup application in Ionic Framework using two APIs and also to write unit test cases for the developed application using Karma/Jasmine. The application should contain Login,Register and Home page.
 Also, create a mobile application related to the project.<br><br>
 <h3><b><u>About Ionic:</u></b></h3>
