@@ -40,6 +40,36 @@ New users can register from home page or login page using the **(New Users Regis
 <b>Android View:</b><br><br>
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/registerAndroid.JPG"  height=500px ></div><br><br>
-Once the user successfully logs in, he is redirected to the home page, where user enters a city name and markers will be displayed on the map corresponding to the cinema's location.<br><br>
+Once the user successfully logs in, he is redirected to the home page, where user can know his geographical position by clicking on the get coordinates button and when he hits the search button, markers will be displayed on the map corresponding to the cinema's location around the user location.<br><br>
+<b>Web View:</b><br><br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/MapsKansasWeb.JPG" height=500px ></div><br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%208-%20Ionic%20with%20cordova%20plugin/documentation/Kansas.JPG" height=500px ></div><br><br>
+<b>Android View:</b><br><br>
+<div align="center">
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%208-%20Ionic%20with%20cordova%20plugin/documentation/Kansasand.JPG"  height=500px ></div><br><br>
+When the users clicks on the marker, that cinema's name, address along with temperature and weather conditions are displayed as shown below.<br><br>
+<b>Web View:</b><br><br>
+<div align="center">
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%208-%20Ionic%20with%20cordova%20plugin/documentation/kansas1.JPG" height=500px ></div><br><br>
+<b>Android View:</b><br><br>
+<div align="center">
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%208-%20Ionic%20with%20cordova%20plugin/documentation/kansas1and.JPG"  height=500px ></div><br><br>
+<h3><b><u>Testing and Performance Check</u></b></h3>
+ 
+The webpages are tested in YSLOW. YSlow analyzes web pages and why they're slow based on Yahoo!'s rules for high performance web sites. The grades for individual rules are computed differently depending on the rule. 
+
+The below are the screen shots for the application.<br/>
+<div align="center">
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%208-%20Ionic%20with%20cordova%20plugin/documentation/landingyslow1.jpg"  height=500px ></div><br><br>
+<div align="center">
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%208-%20Ionic%20with%20cordova%20plugin/documentation/mapyslow.JPG"  height=500px ></div><br><br>
+<h3><b><u>References</u></b></h3>
+ASE Tutorial-8
+
+<a href="http://stackoverflow.com">http://stackoverflow.com</a> 
+
+<a href="http://www.tutorialspoint.com/ionic/">http://www.tutorialspoint.com/ionic/</a>
+
+<a href="http://ionicframework.com/">http://ionicframework.com/</a>
+
+
