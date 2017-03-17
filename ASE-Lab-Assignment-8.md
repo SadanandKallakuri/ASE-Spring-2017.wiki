@@ -4,7 +4,7 @@
     Class id : 37<br></i>
 <hr><br>
 
-<b><u> Objective:</u></b><br>
+### <b><u> Objective:</u></b><br>
 Extend your application created in Lab tutorial 7 with the following:<br>Use at least one cordova plugin related to your project.<br>Use Yslow to analyse the performance of all your htmls.<br>Deploy your application to your android device.<br><br>
 <h3><b><u>Softwares/Languages Used:</u></b></h3> 
 
