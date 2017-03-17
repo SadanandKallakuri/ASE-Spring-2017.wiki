@@ -19,7 +19,7 @@ Ionic, WebStorm, Karma, Jasmine, Brackets, Angular JS, HTML, CSS<br><br>
 
 Google Geocoding API, OpenWeatherMap API, Foursquare API <br><br>
 <h3><b><u>Description:</u></b></h3>
-**CineGo!** is a user-friendly application, used for searching cinemas at a user-provided location. The application also returns the address of the selected cinemas, along with the corresponding weather information.This application contains mainly Login and Registration Page, Home Page where user can search for multiplexes. The in-detail view of application is explained below. <br><br>
+<b>CineGo!</b> is a user-friendly application, used for searching cinemas at a user-provided location. The application also returns the address of the selected cinemas, along with the corresponding weather information.This application contains mainly Login and Registration Page, Home Page where user can search for multiplexes. The in-detail view of application is explained below. <br><br>
 <h4><b><u>Wireframes:</u></b></h4>
 These are the wireframes for the landing page, login page and register page used in our application.<br><br>
 <div align="center">
@@ -74,7 +74,7 @@ The below are few test cases that are executed on the application using Karma.<b
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%207%20-%20Ionic%20Framework/documentation/TestCases.jpg" "alt="Android"><br><br>
 <i="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/karma.jpg" "alt="Android">
 <h3><b><u>References</u></b></h3>
-ASE Tutorial-5
+ASE Tutorial-7
 
 <a href="http://stackoverflow.com">http://stackoverflow.com</a> 
 
