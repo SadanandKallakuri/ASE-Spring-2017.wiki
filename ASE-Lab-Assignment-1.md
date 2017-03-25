@@ -1,4 +1,4 @@
-###LAB ASSIGNMENT-1
+# LAB ASSIGNMENT-1
 
 
 <b>1)UML class diagram for a chat application.</b><br>
