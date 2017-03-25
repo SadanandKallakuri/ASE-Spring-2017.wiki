@@ -19,7 +19,30 @@ OpenWeatherMap API<br>
 <h3><b><u>Application Description</u></b></h3>
 The application is about creating Private REST Service using Mash up of two public service i.e. REST Countries API and OpenWeatherMap API.<br><br>
 <h3><b>REST Countries API:</b></h3>
-Using this API, the details of a Country is returned in JSON. The returned values of latitude and longitudes are then sent to the other api used in the application, OpenWeatherMap. JSON Objects/Arrays used from this API are Name,Capital,Region,Population and Currency.<br><br>
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab1-Class%20Diagram%20For%20A%20Chat%20Application/Documentation/Sync.png" width="650"/>. <br><br>
+Using this API, the details of a Country is returned in JSON. The returned values of latitude and longitudes are then sent to the other api used in the application, OpenWeatherMap. JSON Objects/Arrays used from this API are Name,Capital,Region,Population and Currency.<br>
+Below image shows the details retrieved from the above API for the country ARGENTINA.<br><br> 
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/argenjson.PNG" width="650"/>. <br><br>
+<h3><b>OpenWeatherMap API:</b></h3>
+Using the latitude and longitude results, from the above API the current weather in that area of the are displayed. JSON Objects/Arrays used here are Condition,Temperature,Pressure and Humidity.<br>
+Below image shows the climatic conditions of the place with latitude=65 and longitude=105.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/weatherjson.PNG" width="650"/>. <br><br>
+<h3><b>Mashup Description:</b></h3>
+Using the JSON Objects/Arrays from the above two services, a new JSON is created which combines all the above mentioned JSON Objects/Arrays into a single JSON.<br>
+The code implementing above is shown in below picture.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/MashUp.jpg" width="650"/>. <br><br>
+The above created custom service is used for retrieving data for many countries. Some of the examples are shown below.<br>
+JSON data retrieved using above service for Argentina is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/mashuparg.PNG" width="650"/>. <br><br>
+JSON data retrieved using above service for Australia is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/mashupaus.PNG" width="650"/>. <br><br>
+JSON data retrieved using above service for United Kingdom is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/mashupuk.PNG" width="650"/>. <br><br>
+JSON data retrieved using above service for New Zealand is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/mashupnz.PNG" width="650"/>. <br><br>
+JSON data retrieved using above service for South Africa is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/mashupsa.PNG" width="650"/>. <br><br>
+
+
+
 
 
