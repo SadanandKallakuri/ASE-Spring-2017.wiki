@@ -41,6 +41,28 @@ JSON data retrieved using above service for New Zealand is shown below.<br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/mashupnz.PNG" width="650"/>. <br><br>
 JSON data retrieved using above service for South Africa is shown below.<br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/mashupsa.PNG" width="650"/>. <br><br>
+Used the above custom private service in web application <b>WEATHER HERE</b> . AngularJS,HTML and CSS are used to Parse and Display the JSON and to create a good UI. UI was carefully developed to provide clear visibility as well as to attract Users to use the Application.<br>
+The code implementing the parse is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/jsparse.PNG" width="650"/>. <br><br>
+The home page of <b>WEATHER HERE</b> is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/home.PNG" width="650"/>. <br><br>
+Here the user can enter country of his choice to find its details and the corresponding weather conditions of that location.<br>
+The application's response for country Argentina is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/apparg.PNG" width="650"/>. <br><br>
+As we can see, the results from both api's are displayed indicating successful mashup. Some of the application's screens for other countries are shown below.<br>
+The application's response for country Australia is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/appaus.PNG" width="650"/>. <br><br>
+The application's response for country United Kingdom is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/appuk.PNG" width="650"/>. <br><br>
+The application's response for country New Zealand is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/appnz.PNG" width="650"/>. <br><br>
+The application's response for country South Africa is shown below.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%209-%20Rest%20Services/documentation/appsa.PNG" width="650"/>. <br><br>
+
+ 
+ 
+
+
 
 
 
