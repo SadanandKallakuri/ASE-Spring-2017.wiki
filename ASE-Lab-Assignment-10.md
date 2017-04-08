@@ -11,10 +11,10 @@ CRUD stands for create, read, update, and delete. These terms are the foundation
 introduction to the MongoDB data model as well as queries and data manipulations. The core documentation of query and
 data manipulation.
 A main page has been created with a login and register button.The user will be redirected to corresponding pages based on his choice.<br>
-### Main Page Screenshot:<br><br>
+### Main Page Screenshot:<br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/LAB%2010-%20MONGO%20CRUD/documentation/landing.JPG" width="650"/>. <br><br>
 If the user clicks the login page he will be redirected to login page.
-### Login Page Screenshot:<br><br>
+### Login Page Screenshot:<br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/LAB%2010-%20MONGO%20CRUD/documentation/login.JPG" width="650"/>. <br><br>
 The user will enter the username and password.And the details are stored in the MongoDB<br>
 Next the user clicks the register page and he is directed to the register page.<br><br>
@@ -33,6 +33,8 @@ Next Similarly the user can delete a tuple based on the name.Here the name test 
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/LAB%2010-%20MONGO%20CRUD/documentation/del1.JPG" width="650"/>. <br><br>
 After successful operation the entire tuple is deleted.<br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/LAB%2010-%20MONGO%20CRUD/documentation/succdel.JPG" width="650"/>. <br><br>
+Now after the successful operation the tuple isnt available in the table.<br><br>
+<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/LAB%2010-%20MONGO%20CRUD/documentation/deletedsuccessful.JPG" width="650"/>. <br><br>
 AWS Deployment.<br><br>
 <img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/LAB%2010-%20MONGO%20CRUD/documentation/aws.JPG" width="650"/>. <br><br>
 
